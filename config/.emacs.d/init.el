@@ -18,6 +18,12 @@
 
 (load (expand-file-name "core/clipboard" config-dir))
 (load (expand-file-name "core/packages" config-dir))
+;; (use-package typst-ts-mode
+;;   :ensure t
+;;   :vc (:url "https://codeberg.org")
+;;   :custom
+;;   ;; Hace que compile automáticamente al guardar el archivo
+;;   (typst-ts-mode-watch-options "--open"))
 
 (load (expand-file-name "tools/backups" config-dir))
 (load (expand-file-name "tools/treemacs" config-dir))

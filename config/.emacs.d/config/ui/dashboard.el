@@ -48,6 +48,7 @@
        "Settings" "Open init.el"
        (lambda (&rest _) (find-file user-init-file))))))
   :config
+
   ;; só abre dashboard se não abrir arquivo direto
   (defun my/dashboard-maybe-show ()
     (unless (buffer-file-name)
