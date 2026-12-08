@@ -5,9 +5,10 @@
     <p style="text-align:center;">
       This repository contains my personal terminal, pugins and emacs setup, including configurations for various packages and terminal utilities. It's designed to streamline my development environment and can serve as a base for others looking to customize their Emacs experience.
     </p>
-    <img src="./images/zshtheme.png" alt="My prompt" width="800"/>
-    <img src="./images/emacs.png" alt="Emacs dashboard" width="800"/>
-    <img src="./images/yazi.png" alt="Yazi" width="800"/>
+    <img src="./images/prompt.png" alt="My prompt" width="800"/>
+    <img src="./images/emacsdashboard.png" alt="Emacs dashboard" width="800"/>
+    <img src="./images/powermenu.png" alt="Power menu" width="800"/>
+    <img src="./images/applauncher.png" alt="App launcher" width="800"/>
 </div>
 
 ## 🚀 Quick Start
@@ -22,7 +23,7 @@ All custom settings will be loaded automatically.
 
 ## 🛠️ Requirements
 
-* Terminal
+### Terminal
  * Kitty
  * Emacs 30+
  * Git
@@ -30,8 +31,8 @@ All custom settings will be loaded automatically.
  * yazi
  * fastfetch
 
-* System
- * TLP (power saving)
+### System
+ * *TLP (power saving)*
  * Waybar
  * hyprlock
  * swayidle
