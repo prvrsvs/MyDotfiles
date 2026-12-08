@@ -3,6 +3,7 @@
 layout {
     gaps 12
     center-focused-column "never"
+    background-color "transparent"
 
     preset-column-widths {
         proportion 0.33333
@@ -36,6 +37,17 @@ layout {
         // top 0
         // bottom 0
     }
+}
+
+// Elimina el relleno negro detrás de las miniaturas en el Overview (Mod+O)
+overview {
+    backdrop-color "transparent"
+}
+
+// Fija el wallpaper detrás de todos los escritorios para que solo se muevan las ventanas
+layer-rule {
+    match namespace="^awww-daemon$"
+    place-within-backdrop true
 }
 
 // Regla para Kitty (evita que niri pinte fondo sólido detrás de la transparencia)
