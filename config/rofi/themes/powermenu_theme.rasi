@@ -1,0 +1,137 @@
+/**
+ * Rofi Theme - Powermenu Circular Icons (Translucent Catppuccin Mocha)
+ **/
+
+configuration {
+    show-icons:                 false;
+}
+
+* {
+    mainbox-spacing:             32px;
+    listview-spacing:            28px;
+    element-padding:             34px 28px;
+    element-border-radius:       100%;
+
+    prompt-font:                 "Iosevka Nerd Font Bold 22";
+    textbox-font:                "Iosevka Nerd Font 11";
+    element-text-font:           "Iosevka Nerd Font 28";
+
+    background-window:           rgba(17, 17, 27, 0.72);
+    background-normal:           rgba(30, 30, 46, 0.65);
+    background-selected:         rgba(203, 166, 247, 0.28);
+    border-normal:               rgba(205, 214, 244, 0.25);
+    border-selected:             #cba6f7;
+    foreground-normal:           #cdd6f4;
+    foreground-selected:         #cba6f7;
+}
+
+window {
+    transparency:                "real";
+    location:                    center;
+    anchor:                      center;
+    fullscreen:                  true;
+    cursor:                      "default";
+    background-color:            var(background-window);
+}
+
+mainbox {
+    enabled:                     true;
+    spacing:                     var(mainbox-spacing);
+    margin:                      0px;
+    background-color:            transparent;
+    children:                    [ "dummy", "inputbar", "listview", "message", "dummy" ];
+}
+
+inputbar {
+    enabled:                     true;
+    background-color:            transparent;
+    children:                    [ "dummy", "prompt", "dummy" ];
+}
+
+dummy {
+    background-color:            transparent;
+}
+
+prompt {
+    enabled:                     true;
+    font:                        var(prompt-font);
+    background-color:            transparent;
+    text-color:                  var(foreground-normal);
+}
+
+message {
+    enabled:                     true;
+    margin:                      0px 35%;
+    padding:                     10px 18px;
+    border:                      1px;
+    border-color:                var(border-normal);
+    border-radius:               16px;
+    background-color:            var(background-normal);
+    text-color:                  var(foreground-normal);
+}
+
+textbox {
+    font:                        var(textbox-font);
+    background-color:            transparent;
+    text-color:                  inherit;
+    vertical-align:              0.5;
+    horizontal-align:            0.5;
+}
+
+listview {
+    enabled:                     true;
+    expand:                      false;
+    columns:                     5;
+    lines:                       1;
+    cycle:                       true;
+    dynamic:                     true;
+    scrollbar:                   false;
+    layout:                      vertical;
+    reverse:                     false;
+    fixed-height:                true;
+    fixed-columns:               true;
+
+    margin:                      0px 24%;
+    spacing:                     var(listview-spacing);
+    background-color:            transparent;
+    cursor:                      "default";
+}
+
+element {
+    enabled:                     true;
+    padding:                     var(element-padding);
+    border:                      2px;
+    border-color:                var(border-normal);
+    border-radius:               var(element-border-radius);
+    background-color:            var(background-normal);
+    text-color:                  var(foreground-normal);
+    cursor:                      pointer;
+}
+
+element normal.normal,
+element alternate.normal {
+    background-color:            var(background-normal);
+    text-color:                  var(foreground-normal);
+}
+
+element {
+    enabled:                     true;
+    padding:                     32px 18px;
+    border:                      2px;
+    border-color:                var(border-normal);
+    border-radius:               100%;
+    background-color:            var(background-normal);
+    text-color:                  var(foreground-normal);
+    cursor:                      pointer;
+    children:                    [ "element-text" ];
+}
+
+element-text {
+    font:                        "Symbols Nerd Font Mono 30";
+    expand:                      true;
+    background-color:            transparent;
+    text-color:                  inherit;
+    cursor:                      inherit;
+    vertical-align:              0.5;
+    horizontal-align:            0.5;
+}
