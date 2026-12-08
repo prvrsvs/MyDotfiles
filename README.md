@@ -21,12 +21,24 @@ git clone https://github.com/prvrsvs/MyDotfiles.git
 All custom settings will be loaded automatically.
 
 ## 🛠️ Requirements
-* Kitty
-* Emacs 30+
-* Git
-* zsh
-* yazi
-* Dank Mono fonts
+
+* Terminal
+ * Kitty
+ * Emacs 30+
+ * Git
+ * zsh
+ * yazi
+ * fastfetch
+
+* System
+ * TLP (power saving)
+ * Waybar
+ * hyprlock
+ * swayidle
+ * pulseaudio
+ * Dank Mono fonts
+ * awww
+ * rofi 
 
 ## 💡 Notes
 
