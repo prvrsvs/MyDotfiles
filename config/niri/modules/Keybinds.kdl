@@ -265,6 +265,7 @@ binds {
     Mod+F10 { screenshot; }
     Ctrl+F10 { screenshot-screen; }
     Alt+F10 { screenshot-window; }
+    Mod+B { spawn "sh" "-c" "pkill -x waybar || waybar"; }
 
     // Applications such as remote-desktop clients and software KVM switches may
     // request that niri stops processing the keyboard shortcuts defined here
