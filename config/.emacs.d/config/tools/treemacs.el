@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 
 ;;; treemacs-config.el --- Treemacs with Nerd Icons
 
@@ -36,6 +37,7 @@
 
 ;; Nerd Icons theme for Treemacs
 (use-package treemacs-nerd-icons
+  :ensure t
   :after nerd-icons
   :defer nil
   :config

@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;;-------------------- Corfu --------------------
 ;; 1. Motor de filtrado (imprescindible para Eglot + Corfu)
 (use-package orderless
@@ -16,11 +17,5 @@
   (corfu-cycle t)                ; Permitir navegar cíclicamente con Tab/Arrow
   :config
   (global-corfu-mode))           ; Carga el modo global una vez instanciado corfu
-
-;; corfu para terminal
-(use-package corfu-terminal
-  :ensure t
-  :config
-  (corfu-terminal-mode +1))
 
 (provide 'corfu)

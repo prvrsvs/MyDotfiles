@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;;; dashboard.el --- Emacs Dashboard Configuration
 
 (require 'cl-lib)
@@ -17,6 +18,7 @@
   :ensure t
   :demand t
   :custom
+  (dashboard-projects-backend 'project-el)
   (dashboard-icon-type 'nerd-icons)
   (dashboard-set-heading-icons t)
   (dashboard-set-file-icons t)
@@ -58,8 +60,6 @@
 
   (set-face-attribute 'dashboard-banner-logo-title nil :height 180 :weight 'bold)
   (set-face-foreground 'dashboard-banner-logo-title "#cba6f7"))
-
-(setq dashboard-projects-backend 'projectile)
 
 (defun my/dashboard-project-name (project-path)
   (file-name-nondirectory (directory-file-name project-path)))

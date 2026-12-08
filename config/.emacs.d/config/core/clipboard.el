@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;;; clipboard.el --- System clipboard integration for Emacs
 
 (defun my-copy-to-clipboard ()

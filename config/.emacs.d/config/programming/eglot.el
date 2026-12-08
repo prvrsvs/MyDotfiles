@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (use-package cape
   :ensure t
   :init

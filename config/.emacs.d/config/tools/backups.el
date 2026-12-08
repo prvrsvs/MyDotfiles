@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;; Backups and autosaves config file.
 
 
