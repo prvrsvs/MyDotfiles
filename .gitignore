@@ -11,6 +11,8 @@
 /config/.emacs.d/transient/
 /config/.emacs.d/recentf
 /config/.emacs.d/.cache/
+/config/.emacs.d/projects.eld
+/config/.emacs.d/recentf.eld
 
 # Archivos temporales de Emacs
 /config/.emacs.d/*~
