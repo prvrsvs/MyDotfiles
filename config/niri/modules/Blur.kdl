@@ -1,0 +1,9 @@
+//----
+// Blur
+//----
+
+
+window-rule {
+    match app-id="kitty"
+    draw-border-with-background false
+}

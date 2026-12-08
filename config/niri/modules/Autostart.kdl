@@ -1,0 +1,8 @@
+//----
+// Launch at startup
+//----
+
+spawn-at-startup "swayidle" "-w"
+spawn-at-startup "waybar"
+spawn-at-startup "awww-daemon"
+spawn-at-startup "mako"
