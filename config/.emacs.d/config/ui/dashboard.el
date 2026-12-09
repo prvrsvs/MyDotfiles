@@ -6,7 +6,7 @@
 (use-package nerd-icons
   :ensure t
   :config
-  (setq nerd-icons-font-family "Symbols Nerd Font Mono"))
+  (setq nerd-icons-font-family "Symbols Nerd Font"))
 
 (defun select-random-banner ()
   (let* ((banners-dir "~/.emacs.d/config/ui/banners/")
