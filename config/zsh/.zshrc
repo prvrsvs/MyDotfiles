@@ -1,78 +1,114 @@
 # ==========================================
-# PRVRSVS ZSH CONFIGURATION
-# ==========================================
+
+# OPTIONS
 
 # ==========================================
-# OPTIONS
-# ==========================================
+
 
 setopt PROMPT_SUBST
+
 setopt AUTO_CD
+
 setopt CORRECT
+
 setopt HIST_IGNORE_DUPS
+
 setopt SHARE_HISTORY
 
+
 # ==========================================
+
 # HISTORY
+
 # ==========================================
+
 
 HISTFILE="$ZDOTDIR/.zsh_history"
+
 HISTSIZE=10000
+
 SAVEHIST=10000
 
+
 # ==========================================
+
 # COLORS
+
 # ==========================================
+
 
 autoload -U colors && colors
 
+
 # ==========================================
+
 # GIT
+
 # ==========================================
+
 
 function git_prompt_info() {
-    local branch
 
-    if git rev-parse --is-inside-work-tree &>/dev/null; then
-        branch=$(git branch --show-current 2>/dev/null)
+local branch
 
-        if [[ -n "$branch" ]]; then
-            echo "  $branch"
-        fi
-    fi
+
+if git rev-parse --is-inside-work-tree &>/dev/null; then
+
+branch=$(git branch --show-current 2>/dev/null)
+
+
+if [[ -n "$branch" ]]; then
+
+echo "  $branch"
+
+fi
+
+fi
+
 }
 
+
 # ==========================================
+
 # PROJECT DIRECTORY
+
 # ==========================================
+
 
 function root_dir() {
-    if [[ "$PWD" == "$HOME" ]]; then
-        return
-    fi
 
-    echo "%F{red}[%f%F{green}%f %F{green}%~%f%F{red}]%f"
+if [[ "$PWD" == "$HOME" ]]; then
+
+return
+
+fi
+
+
+echo "%F{white} %F{white}%~%f%F{white}%f"
+
 }
+
 
 # ==========================================
 # PREVIOUS COMMAND
 # ==========================================
 
-function precmd() {
-    local exit_code=$?
+autoload -Uz add-zsh-hook
 
+function show_exit_code() {
+    local exit_code=$?
     if (( exit_code != 0 )); then
-        print -P "%F{red}──[%f%F{red}$exit_code%f%F{red}]%f"
+        print -P "%F{white}──[%f%F{white}$exit_code%f%F{white}]%f"
     fi
 }
+add-zsh-hook precmd show_exit_code
 
 # ==========================================
 # PROMPT
 # ==========================================
 
-PROMPT='%F{red}
-┌─[%F{blue}⚡%f%F{blue}%n%f%F{red}]%f $(root_dir)$(git_prompt_info)
-%F{red}└── %f'
+PROMPT='%F{white}
+%F{white} ⚡%f$(root_dir)$(git_prompt_info) '
 
 # ==========================================
 # ALIAS
@@ -82,14 +118,25 @@ alias ls='eza --icons --group-directories-first'
 alias ll='eza -lah --icons --group-directories-first'
 alias la='eza -a --icons --group-directories-first'
 alias emac='emacs'
-alias cd ..='..'
+alias ..='cd ..'
+
+# ==========================================
+# VTERM INTEGRATION
+# ==========================================
+
+if [[ "$INSIDE_EMACS" = 'vterm' ]]; then
+    VTERM_SH=(~/.emacs.d/elpa/vterm-*/etc/emacs-vterm-zsh.sh(N))
+    if [[ -n "$VTERM_SH[1]" && -f "$VTERM_SH[1]" ]]; then
+        source "$VTERM_SH[1]"
+    fi
+fi
 
 # ==========================================
 # AUTOCOMPLETION
 # ==========================================
 
 # Autosuggestions
-source ~/.local/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
+source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
 
 # Syntax highlighting — debe ir al final
-source ~/.local/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
