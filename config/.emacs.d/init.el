@@ -28,6 +28,7 @@
 
 (load (expand-file-name "tools/backups" config-dir))
 (load (expand-file-name "tools/treemacs" config-dir))
+(load (expand-file-name "tools/vterm" config-dir))
 
 (load (expand-file-name "ui/linenumber" config-dir))
 (load (expand-file-name "ui/theme" config-dir))
