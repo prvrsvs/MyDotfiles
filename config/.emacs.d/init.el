@@ -37,7 +37,7 @@
 (load (expand-file-name "completion/corfu" config-dir))
 
 (load (expand-file-name "programming/eglot" config-dir))
-
+(load (expand-file-name "programming/python" config-dir))
 
 ;; custom-set-variables was added by Custom.
 ;; If you edit it by hand, you could mess it up, so be careful.
