@@ -1,0 +1,29 @@
+[config]
+reload_apps = true
+
+[templates.kitty]
+input_path = "~/.config/matugen/templates/kitty-colors.conf"
+output_path = "~/.cache/matugen/kitty-colors.conf"
+post_hook = "pkill -USR1 -x kitty || true"
+
+[templates.waybar]
+input_path = "~/.config/matugen/templates/waybar-colors.css"
+output_path = "~/.cache/matugen/waybar-colors.css"
+post_hook = "pkill -SIGUSR2 waybar 2>/dev/null || true"
+
+[templates.rofi]
+input_path = "~/.config/matugen/templates/rofi-colors.rasi"
+output_path = "~/.cache/matugen/rofi-colors.rasi"
+
+[templates.hyprlock]
+input_path = "~/.config/matugen/templates/hyprlock-colors.conf"
+output_path = "~/.cache/matugen/hyprlock-colors.conf"
+
+[templates.emacs]
+input_path = "~/.config/matugen/templates/emacs-colors.el"
+output_path = "~/.cache/matugen/emacs-colors.el"
+post_hook = "emacsclient -e '(my/apply-matugen-colors)' 2>/dev/null || true"
+
+[templates.niri]
+input_path = "~/.config/matugen/templates/niri-colors.kdl"
+output_path = "~/.cache/matugen/niri-colors.kdl"
