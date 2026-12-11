@@ -15,8 +15,6 @@ layout {
 
     focus-ring {
         width 2
-        active-color "#7fc8ff"
-        inactive-color "#505050"
     }
 
     border {
@@ -55,3 +53,5 @@ window-rule {
     match app-id="kitty"
     draw-border-with-background false
 }
+
+include "/home/prvrsvs/.cache/matugen/niri-colors.kdl"
