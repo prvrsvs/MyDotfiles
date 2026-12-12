@@ -1,6 +1,10 @@
 [config]
 reload_apps = true
 
+[templates.termusic]
+input_path = "~/.config/matugen/templates/termusic-colors.conf"
+output_path = "~/.config/termusic/termusic-colors.conf"
+
 [templates.kitty]
 input_path = "~/.config/matugen/templates/kitty-colors.conf"
 output_path = "~/.cache/matugen/kitty-colors.conf"
