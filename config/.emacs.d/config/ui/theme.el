@@ -28,9 +28,9 @@
                             :foreground "#f5c2e7"
                             :underline t)))))
 
-;;-------------------- catppuccin --------------------
-  (use-package catppuccin-theme
-  :vc  (:url "https://github.com/catppuccin/emacs")
+;;-------------------- catppuccin (base) --------------------
+(use-package catppuccin-theme
+  :vc (:url "https://github.com/catppuccin/emacs")
   :init
   (setq catppuccin-flavor 'mocha)
   :config
@@ -39,6 +39,22 @@
                       :slant 'italic
                       :foreground "gray50")
   (my/enable-terminal-transparency))
+
+;;-------------------- matugen (colores dinámicos) --------------------
+(defun my/apply-matugen-colors ()
+  "Carga la paleta generada por matugen y reaplica transparencia en terminal."
+  (let ((matugen-file (expand-file-name "~/.cache/matugen/emacs-colors.el")))
+    (when (file-exists-p matugen-file)
+      (load-file matugen-file)
+      (my/enable-terminal-transparency))))
+
+;; Aplicar colores de matugen al arrancar si ya existen
+(my/apply-matugen-colors)
+
+;; Iniciar servidor para que matugen pueda actualizar Emacs en vivo
+(require 'server)
+(unless (server-running-p)
+  (server-start))
 
 ;; Ejecutar al abrir nuevos frames y cada vez que se cargue un tema
 (add-hook 'after-make-frame-functions #'my/enable-terminal-transparency)

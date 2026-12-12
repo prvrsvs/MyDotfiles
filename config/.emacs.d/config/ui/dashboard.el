@@ -50,8 +50,6 @@
        "Settings" "Open init.el"
        (lambda (&rest _) (find-file user-init-file))))))
   :config
-
-  ;; só abre dashboard se não abrir arquivo direto
   (defun my/dashboard-maybe-show ()
     (unless (buffer-file-name)
       (dashboard-refresh-buffer)
@@ -59,7 +57,10 @@
   (add-hook 'after-init-hook #'my/dashboard-maybe-show)
 
   (set-face-attribute 'dashboard-banner-logo-title nil :height 180 :weight 'bold)
-  (set-face-foreground 'dashboard-banner-logo-title "#cba6f7"))
+  (set-face-foreground 'dashboard-banner-logo-title "#cba6f7")
+
+  (when (fboundp 'my/apply-matugen-colors)
+    (my/apply-matugen-colors)))
 
 (defun my/dashboard-project-name (project-path)
   (file-name-nondirectory (directory-file-name project-path)))
