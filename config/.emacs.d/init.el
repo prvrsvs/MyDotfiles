@@ -33,11 +33,13 @@
 (load (expand-file-name "ui/linenumber" config-dir))
 (load (expand-file-name "ui/theme" config-dir))
 (load (expand-file-name "ui/dashboard" config-dir))
+(load (expand-file-name "ui/emojis" config-dir))
 
 (load (expand-file-name "completion/corfu" config-dir))
 
 (load (expand-file-name "programming/eglot" config-dir))
 (load (expand-file-name "programming/python" config-dir))
+(load (expand-file-name "programming/markdown" config-dir))
 
 ;; custom-set-variables was added by Custom.
 ;; If you edit it by hand, you could mess it up, so be careful.
