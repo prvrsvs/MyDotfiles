@@ -13,6 +13,11 @@
 	    (lambda ()
 	      (display-line-numbers-mode -1))))
 
+;; Reserva siempre 4 columnas (ej. " 100 ") para que el texto nunca salte al llegar a 100 o 1000
+(setq-default display-line-numbers-width 4)
+;; Evita que el margen vuelva a encogerse si subes o borras líneas
+(setq-default display-line-numbers-grow-only t)
+
 ;; Estilo de los números de línea (blanco inactivo, morado activo, fondo blur)
 (defun my/style-line-numbers (&optional frame)
   (let ((f (or frame (selected-frame))))
