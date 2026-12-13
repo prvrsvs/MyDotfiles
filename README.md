@@ -55,23 +55,23 @@ git clone https://github.com/prvrsvs/MyDotfiles.git
 <summary>Click to reveal</summary>
 
 ### Emacs
- * **![Emacs dashboard](./images/emacs.jpg)**
- * **![Emacs editor](./images/emacs-editor.jpg)**
+  **![Emacs dashboard](./images/emacs.png)**
+  **![Emacs editor](./images/emacs-editor.png)**
 
 ### Termusic
- * **![Termusic home](./images/termusic.jpg)**
- * **![Termusic lyrics](./images/lyrics.jpg)**
+  **![Termusic home](./images/termusic.png)**
+  **![Termusic lyrics](./images/lyrics.png)**
 
 ### Terminal
 
 ### Hyprlock
- * **![Hyprlock](./images/hyprlock.png)**
+  **![Hyprlock](./images/hyprlock.png)**
 
 ### Launcher
- * **![Launcher](./images/applauncher.png)**
+  **![Launcher](./images/applauncher.png)**
  
 ### PowerMenu
- * **![PowerMenu](./images/powermenu.png)**
+  **![PowerMenu](./images/powermenu.png)**
 
 ### Waybar
 
