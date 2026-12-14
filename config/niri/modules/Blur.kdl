@@ -4,6 +4,10 @@
 
 
 window-rule {
-    match app-id="kitty"
+match app-id="kitty"
     draw-border-with-background false
+}
+
+blur {
+offset 7.0
 }
