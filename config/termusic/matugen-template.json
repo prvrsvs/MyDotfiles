@@ -1,0 +1,20 @@
+{
+  "primary": "{{colors.primary.default.hex}}",
+  "secondary": "{{colors.secondary.default.hex}}",
+  "muted": "{{colors.outline.default.hex}}",
+  "error": "{{colors.error.default.hex}}",
+  "fg": "{{colors.on_surface.default.hex}}",
+  "subtle": "{{colors.tertiary.default.hex}}",
+  "bg": "{{colors.surface.default.hex}}",
+  "love": "{{colors.tertiary.default.hex}}",
+  "active": "{{colors.secondary.default.hex}}",
+  "progress": "{{colors.primary.default.hex}}",
+  "surface": "{{colors.surface_container.default.hex}}",
+  "accent": "{{colors.primary.default.hex}}",
+  "accent_warm": "{{colors.tertiary.default.hex}}",
+  "bear": "{{colors.tertiary.default.hex}}",
+  "mode_normal_bg": "{{colors.secondary.default.hex}}",
+  "mode_search_bg": "{{colors.primary.default.hex}}",
+  "mode_command_bg": "{{colors.tertiary.default.hex}}",
+  "mode_chip_fg": "{{colors.on_primary.default.hex}}"
+}
