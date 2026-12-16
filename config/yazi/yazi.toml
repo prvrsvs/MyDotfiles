@@ -2,6 +2,15 @@
 edit = [
     { run = 'emacs -nw -- %s', block = true, desc = "Emacs", for = "unix" },
 ]
+play = [
+    { run = 'mpv --force-window=yes -- %s', orphan = true, desc = "Reproducir con mpv", for = "unix" },
+]
+
+[open]
+prepend_rules = [
+    { mime = "video/*", use = "play" },
+    { mime = "audio/*", use = "play" },
+]
 
 [preview]
 image_filter = "lanczos3"
