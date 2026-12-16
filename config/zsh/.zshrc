@@ -140,3 +140,22 @@ source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
 
 # Syntax highlighting — debe ir al final
 source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+
+# Added by vibez installer
+export PATH="${HOME}/.local/bin:${PATH}"
+
+
+# ==========================================
+# CMATRIX
+# ==========================================
+
+cmatrix() {
+  local bg=$(kitty @ get-colors | awk '/^background / {print $2}')
+  local c0=$(kitty @ get-colors | awk '/^color0 / {print $2}')
+  kitty @ set-colors color0="$bg"
+  command cmatrix -b "$@"
+  kitty @ set-colors color0="$c0"
+}
+
+
+eval "$(zoxide init zsh)"
